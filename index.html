@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Wellness Center | Kesehatan Mental Holistik</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: {
+                            50: '#F4F7F5',
+                            100: '#E3EBE6',
+                            500: '#84A98C',
+                            600: '#52796F',
+                            800: '#354F52',
+                            900: '#2F3E46'
+                        },
+                        sand: '#F5F5F5',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-sage-50 text-sage-900 font-sans antialiased selection:bg-sage-200 selection:text-sage-900">
+
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div
+            class="absolute top-0 left-1/4 w-96 h-96 bg-sage-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob">
+        </div>
+        <div
+            class="absolute top-0 right-1/4 w-96 h-96 bg-green-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000">
+        </div>
+        <div
+            class="absolute -bottom-32 left-1/3 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-4000">
+        </div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="glass rounded-full px-6 py-3 flex justify-between items-center shadow-sm">
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="bg-sage-500 text-white p-2 rounded-full group-hover:rotate-12 transition duration-300">
+                        <i class="ri-plant-fill text-xl"></i>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-tight text-sage-900">Serenity.</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8 font-medium text-sm text-sage-800">
+                    <a href="#home" class="hover:text-sage-500 transition">Beranda</a>
+                    <a href="#layanan" class="hover:text-sage-500 transition">Layanan</a>
+                    <a href="#dokter" class="hover:text-sage-500 transition">Dokter</a>
+                    <a href="#kontak" class="hover:text-sage-500 transition">Kontak</a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#kontak"
+                        class="bg-sage-900 text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-sage-600 transition shadow-lg hover:shadow-sage-500/30">
+                        Buat Janji
+                    </a>
+                </div>
+                <button class="md:hidden text-2xl text-sage-900" onclick="toggleMenu()">
+                    <i class="ri-menu-4-line"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu"
+            class="hidden absolute top-20 left-6 right-6 glass rounded-2xl p-4 flex-col gap-4 text-center shadow-xl origin-top animate-fade-in-up">
+            <a href="#home" class="block py-2 font-medium hover:text-sage-500">Beranda</a>
+            <a href="#layanan" class="block py-2 font-medium hover:text-sage-500">Layanan</a>
+            <a href="#dokter" class="block py-2 font-medium hover:text-sage-500">Tim Kami</a>
+            <a href="#kontak" class="block py-2 font-bold text-sage-600">Buat Janji</a>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center pt-24 px-6 relative">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-left space-y-6 animate-fade-in-up">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-sage-200 shadow-sm text-sage-600 text-sm font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    Klinik Kesehatan Mental #1 di Sidoarjo
+                </div>
+                <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight text-sage-900">
+                    Pulihkan Jiwa,<br>
+                    <span class="text-sage-500 italic">Temukan Tenang.</span>
+                </h1>
+                <p class="text-lg text-gray-600 max-w-lg leading-relaxed">
+                    Kami menggabungkan psikologi klinis dengan terapi mindfulness untuk membantu Anda kembali utuh di
+                    tengah dunia yang bising.
+                </p>
+                <div class="flex gap-4 pt-4">
+                    <a href="#layanan"
+                        class="px-8 py-4 bg-sage-900 text-white rounded-full font-semibold hover:bg-sage-800 transition shadow-xl">Jelajahi
+                        Layanan</a>
+                    <button onclick="startBreathing()"
+                        class="px-8 py-4 bg-white border border-sage-200 text-sage-900 rounded-full font-semibold hover:bg-sage-50 transition flex items-center gap-2">
+                        <i class="ri-play-circle-line text-xl"></i> Coba Relaksasi
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex justify-center items-center">
+                <div
+                    class="glass p-8 rounded-3xl w-full max-w-md text-center shadow-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sage-300 to-sage-600"></div>
+
+                    <h3 class="font-serif text-xl font-bold mb-8 text-sage-900">Fitur Penenang Diri</h3>
+
+                    <div onclick="startBreathing()"
+                        class="relative h-64 w-64 mx-auto flex items-center justify-center mb-8 cursor-pointer group/circle transition-transform active:scale-95">
+
+                        <div id="breathe-circle"
+                            class="absolute inset-0 bg-sage-500 rounded-full opacity-20 transform scale-100 transition-all duration-[4000ms] ease-in-out">
+                        </div>
+
+                        <div
+                            class="absolute inset-4 border-2 border-sage-300 rounded-full border-dashed animate-[spin_10s_linear_infinite]">
+                        </div>
+
+                        <div id="play-icon"
+                            class="absolute z-20 text-sage-600 text-5xl opacity-80 group-hover/circle:scale-110 transition duration-300 bg-white/50 rounded-full p-2 backdrop-blur-sm">
+                            <i class="ri-play-fill"></i>
+                        </div>
+
+                        <div class="relative z-10">
+                            <span id="breathe-text"
+                                class="block font-serif text-2xl font-bold text-sage-800 transition-all duration-500 mt-12">Mulai</span>
+                            <span id="breathe-sub" class="text-sm text-sage-500 mt-1 block">Tap lingkaran ini</span>
+                        </div>
+                    </div>
+
+                    <p class="text-sm text-gray-500 mb-4">Latihan pernapasan sederhana untuk meredakan kecemasan instan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-24 px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 max-w-2xl mx-auto">
+                <h2 class="font-serif text-4xl font-bold text-sage-900 mb-4">Layanan Unggulan</h2>
+                <p class="text-gray-600">Setiap paket dirancang khusus untuk kebutuhan mental yang berbeda, tanpa
+                    obat-obatan keras.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-300 border border-gray-100 group">
+                    <div
+                        class="w-14 h-14 bg-sage-100 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition">
+                        <i class="ri-chat-heart-line text-3xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Konseling Individu</h3>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">Sesi privat dengan psikolog klinis untuk
+                        masalah kecemasan, depresi, atau trauma.</p>
+                    <div class="flex items-end gap-1 mb-6">
+                        <span class="text-3xl font-bold text-sage-900">Rp 150rb</span>
+                        <span class="text-sm text-gray-400 mb-1">/sesi</span>
+                    </div>
+                    <button onclick="pilihPaket('Konseling')"
+                        class="w-full py-3 rounded-xl border border-sage-200 font-semibold text-sage-700 hover:bg-sage-900 hover:text-white transition">Pilih
+                        Paket</button>
+                </div>
+                <div
+                    class="bg-sage-900 p-8 rounded-3xl shadow-2xl relative overflow-hidden transform md:-translate-y-4">
+                    <div
+                        class="absolute top-0 right-0 bg-sage-500 text-white text-xs px-4 py-1 rounded-bl-xl font-bold">
+                        TERLARIS</div>
+                    <div
+                        class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-white mb-6 backdrop-blur-sm">
+                        <i class="ri-mental-health-line text-3xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold mb-3 text-white">Mindfulness Therapy</h3>
+                    <p class="text-sage-200 text-sm mb-6 leading-relaxed">Gabungan meditasi dan terapi kognitif untuk
+                        ketenangan pikiran jangka panjang.</p>
+                    <div class="flex items-end gap-1 mb-6">
+                        <span class="text-3xl font-bold text-white">Rp 250rb</span>
+                        <span class="text-sm text-sage-300 mb-1">/sesi</span>
+                    </div>
+                    <button onclick="pilihPaket('Mindfulness')"
+                        class="w-full py-3 rounded-xl bg-sage-500 font-semibold text-white hover:bg-white hover:text-sage-900 transition">Pilih
+                        Paket</button>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-300 border border-gray-100 group">
+                    <div
+                        class="w-14 h-14 bg-sage-100 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition">
+                        <i class="ri-group-line text-3xl"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold mb-3">Group Healing</h3>
+                    <p class="text-gray-500 text-sm mb-6 leading-relaxed">Berbagi cerita dalam lingkaran yang aman dan
+                        suportif bersama orang lain.</p>
+                    <div class="flex items-end gap-1 mb-6">
+                        <span class="text-3xl font-bold text-sage-900">Rp 75rb</span>
+                        <span class="text-sm text-gray-400 mb-1">/orang</span>
+                    </div>
+                    <button onclick="pilihPaket('Group Healing')"
+                        class="w-full py-3 rounded-xl border border-sage-200 font-semibold text-sage-700 hover:bg-sage-900 hover:text-white transition">Pilih
+                        Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dokter" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="font-serif text-4xl font-bold text-sage-900 mb-4">Kenalan dengan Ahli Kami</h2>
+                    <p class="text-gray-600">Tim profesional berlisensi yang siap mendengarkan tanpa menghakimi.</p>
+                </div>
+                <a href="#kontak" class="text-sage-600 font-semibold hover:text-sage-900 flex items-center gap-2">
+                    Lihat Semua Tim <i class="ri-arrow-right-line"></i>
+                </a>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="group relative rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ui-avatars.com/api/?name=Dr+Sarah&background=84A98C&color=fff&size=400"
+                        alt="Dr Sarah"
+                        class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-white font-serif text-xl font-bold">Dr. Sarah A.</h3>
+                        <p class="text-sage-200 text-sm">Psikolog Klinis</p>
+                    </div>
+                </div>
+                <div class="group relative rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ui-avatars.com/api/?name=Budi+Santoso&background=52796F&color=fff&size=400"
+                        alt="Budi"
+                        class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-white font-serif text-xl font-bold">Budi Santoso</h3>
+                        <p class="text-sage-200 text-sm">Instruktur Yoga</p>
+                    </div>
+                </div>
+                <div class="group relative rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ui-avatars.com/api/?name=Rina+M&background=354F52&color=fff&size=400" alt="Rina"
+                        class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-white font-serif text-xl font-bold">Rina Maharani</h3>
+                        <p class="text-sage-200 text-sm">Konselor Anak</p>
+                    </div>
+                </div>
+                <div
+                    class="rounded-2xl bg-sage-50 border-2 border-dashed border-sage-300 flex flex-col items-center justify-center p-6 text-center hover:bg-sage-100 transition">
+                    <div
+                        class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-sage-500 mb-4 shadow-sm">
+                        <i class="ri-user-add-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-sage-900">Bergabunglah</h3>
+                    <p class="text-sm text-gray-500 mt-2">Apakah Anda terapis?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="pt-24 pb-12 px-6">
+        <div class="max-w-7xl mx-auto bg-sage-900 rounded-[3rem] p-8 md:p-16 text-white overflow-hidden relative">
+            <div
+                class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3">
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 relative z-10">
+                <div>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">Siap Memulai Perjalanan?</h2>
+                    <p class="text-sage-200 text-lg mb-8">Hubungi kami untuk konsultasi gratis 15 menit pertama.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+                            <i class="ri-map-pin-line text-2xl text-sage-300"></i>
+                            <div>
+                                <h4 class="font-bold">Lokasi Kami</h4>
+                                <p class="text-sm text-sage-200">Jl. Pahlawan No. 45, Sidoarjo (Dekat GOR)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+                            <i class="ri-whatsapp-line text-2xl text-sage-300"></i>
+                            <div>
+                                <h4 class="font-bold">WhatsApp Admin</h4>
+                                <p class="text-sm text-sage-200">+62 812-3456-7890 (Online 24 Jam)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form onsubmit="kirimPesan(event)" class="bg-white text-sage-900 p-8 rounded-2xl shadow-xl">
+                    <h3 class="font-serif text-2xl font-bold mb-6">Kirim Pesan Cepat</h3>
+                    <div class="space-y-4">
+                        <input type="text" id="nama" placeholder="Nama Lengkap"
+                            class="w-full px-4 py-3 rounded-lg bg-sage-50 border border-sage-200 focus:outline-none focus:border-sage-500 transition"
+                            required>
+                        <select id="layanan-opt"
+                            class="w-full px-4 py-3 rounded-lg bg-sage-50 border border-sage-200 focus:outline-none focus:border-sage-500 transition">
+                            <option>Pilih Layanan...</option>
+                            <option>Konseling Individu</option>
+                            <option>Mindfulness Therapy</option>
+                            <option>Group Healing</option>
+                        </select>
+                        <textarea id="pesan" rows="3" placeholder="Ceritakan sedikit keluhan Anda..."
+                            class="w-full px-4 py-3 rounded-lg bg-sage-50 border border-sage-200 focus:outline-none focus:border-sage-500 transition"></textarea>
+                        <button type="submit"
+                            class="w-full py-3 bg-sage-600 text-white font-bold rounded-lg hover:bg-sage-800 transition shadow-lg flex justify-center items-center gap-2">
+                            Kirim via WhatsApp <i class="ri-send-plane-fill"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+            <div class="border-t border-white/10 mt-16 pt-8 text-center text-sage-400 text-sm">
+                <p>&copy; 2025 Serenity Wellness Center. Dibuat dengan sepenuh hati untuk Lomba Web Design.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

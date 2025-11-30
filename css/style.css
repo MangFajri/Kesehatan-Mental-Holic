@@ -1,0 +1,42 @@
+/* css/style.css */
+
+/* Glassmorphism Utility */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Animasi Pernapasan (Breathing Circle) */
+.circle-expand {
+    animation: expand 4s infinite ease-in-out;
+}
+
+@keyframes expand {
+    0%, 100% { 
+        transform: scale(1); 
+        opacity: 0.8; 
+        box-shadow: 0 0 20px rgba(132, 169, 140, 0.3); 
+    }
+    50% { 
+        transform: scale(1.3); 
+        opacity: 0.4; 
+        box-shadow: 0 0 40px rgba(132, 169, 140, 0.6); 
+    }
+}
+
+/* Kustomisasi Scrollbar (Biar rapi) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #84A98C;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #52796F;
+}
